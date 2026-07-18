@@ -1,0 +1,36 @@
+.services {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.services__title {
+  font-size: 2rem;
+  color: #3D2B1F;
+  margin-bottom: 2.5rem;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.service-card {
+  background-color: #F5EFE6;
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.service-card__title {
+  font-size: 1.25rem;
+  color: #3D2B1F;
+  margin-bottom: 0.5rem;
+}
+
+.service-card__description {
+  font-size: 0.95rem;
+  color: #6B5D4F;
+}
