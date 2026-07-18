@@ -2,6 +2,7 @@ import Navbar from './components/Navbar/Navbar'
 import Hero from './components/Hero/Hero'
 import Services from './components/Services/Services'
 import Differentials from './components/Differentials/Differentials'
+import Gallery from './components/Gallery/Gallery'
 
 
 function App() {
@@ -12,6 +13,7 @@ function App() {
         <Hero />
         <Services />
         <Differentials />
+        <Gallery />
       </main>
     </>
   )
